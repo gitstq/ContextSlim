@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextslim"
+version = "1.0.0"
+description = "Lightweight AI Context Intelligent Slimming Engine - Zero-dependency pure Python context compression"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "gitstq"}
+]
+keywords = [
+    "ai", "context", "compression", "token", "optimization",
+    "llm", "agent", "context-window", "slim", "compress",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+contextslim = "contextslim.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/ContextSlim"
+Repository = "https://github.com/gitstq/ContextSlim"
+Issues = "https://github.com/gitstq/ContextSlim/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
